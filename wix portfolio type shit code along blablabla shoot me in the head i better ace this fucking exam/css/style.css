@@ -1,0 +1,151 @@
+@font-face {
+    font-family: "StackSansNotch";
+    src("../fonts/StackSansNotch-Bold.ttf")
+    font-weight: 900;
+}
+
+body {
+    font-family:Geo,Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    background: url("https://wallpapers.com/images/hd/blank-white-gray-gradient-o27d41xsmgsktb1s.jpg")repeat-x;
+    background-color: white;
+    background-position: 0-400px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.2em;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6em;
+}
+
+header {
+    max-width: 100%;
+    padding: 20px 2vw;
+    height: 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 35px;
+    float: left;
+    font-family: "StackSansNotch";
+}
+
+.logo-circle {
+    background: #eea302;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 15px;
+}
+
+nav {
+    float: right;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    padding: 0 15px;
+    border-right: 1px solid black;
+}
+
+nav a:hover {
+    color: #eea302;
+}
+
+nav li:last-child a {
+    border: none;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 47vw 47vw;
+    margin-top: 200px;
+    column-gap: 3vw;
+}
+
+.image-container {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid black;
+    overflow: hidden;
+    text-align: center;
+    float: right;
+
+}
+
+.image-container img {
+    width: 300px;
+    text-align: center;
+}
+
+.section-right h1 {
+    font-size: 6em;
+    margin-bottom: 10px;
+}
+
+.section-right-content {
+    width: 450px;
+}
+
+.circle-links a {
+    width: 120px;
+    height: 120px;
+    display: block;
+    text-align: center;
+    line-height: 120px;
+    background: red;
+    border-radius: 50%;
+    border: 1px solid black;
+    font-weight: bold;
+    float: left;
+    margin-right: 15px;
+    transition: 500ms;
+}
+
+.circle-links a.resume {
+    background-color:#eea302;
+}
+
+.circle-links a.contact {
+    background-color: aqua;
+}
+
+.circle-links a:hover {
+    background-color: #f3f3f3;
+}
+
+footer {
+    width: 92%;
+    margin: auto;
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    border-top: 1px solid #ddd;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+footer p {
+    margin: 0;
+    margin-top: 6px;
+}
+
+footer a:hover{
+    color: #eea302;
+}
+
+.fa-brands {
+    font-size: 30px;
+}
